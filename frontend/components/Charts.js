@@ -7,8 +7,8 @@ import { PRIORITY_LABELS, STATUS_LABELS } from "@/lib/format";
 import EmptyState from "./EmptyState";
 import styles from "./Charts.module.css";
 
-const STATUS_COLORS = { pending: "#9aa2b1", in_progress: "#1f6fb2", in_review: "#d99100", completed: "#1c8a4b" };
-const PRIORITY_COLORS = { low: "#9aa2b1", medium: "#1f6fb2", high: "#e07020", critical: "#c93434" };
+const STATUS_COLORS = { pending: "#c9b79d", in_progress: "#c8792c", in_review: "#e3b75c", completed: "#5b4632" };
+const PRIORITY_COLORS = { low: "#d8c6a8", medium: "#e3b75c", high: "#c8792c", critical: "#7a3b1d" };
 
 export function ChartCard({ title, children }) {
   return (
@@ -49,7 +49,7 @@ export function PriorityBarChart({ data = [] }) {
           <CartesianGrid strokeDasharray="3 3" vertical={false} />
           <XAxis dataKey="name" tickLine={false} />
           <YAxis allowDecimals={false} tickLine={false} />
-          <Tooltip cursor={{ fill: "rgba(52,97,224,0.06)" }} />
+          <Tooltip cursor={{ fill: "rgba(200,121,44,0.08)" }} />
           <Bar dataKey="count" name="Tasks" radius={[6, 6, 0, 0]}>
             {rows.map((r) => <Cell key={r.label} fill={PRIORITY_COLORS[r.label]} />)}
           </Bar>
@@ -70,10 +70,10 @@ export function ProjectProgressChart({ data = [] }) {
           <CartesianGrid strokeDasharray="3 3" horizontal={false} />
           <XAxis type="number" allowDecimals={false} tickLine={false} />
           <YAxis type="category" dataKey="name" width={130} tickLine={false} />
-          <Tooltip cursor={{ fill: "rgba(52,97,224,0.06)" }} />
+          <Tooltip cursor={{ fill: "rgba(200,121,44,0.08)" }} />
           <Legend />
-          <Bar dataKey="Completed" stackId="a" fill="#1c8a4b" />
-          <Bar dataKey="Remaining" stackId="a" fill="#cdd2db" radius={[0, 6, 6, 0]} />
+          <Bar dataKey="Completed" stackId="a" fill="#5b4632" />
+          <Bar dataKey="Remaining" stackId="a" fill="#f4d9a0" radius={[0, 6, 6, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>

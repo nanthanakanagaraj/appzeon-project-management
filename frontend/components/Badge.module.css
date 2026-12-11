@@ -17,10 +17,10 @@
   background: currentColor;
 }
 
-.grey { background: var(--gray-100); color: var(--gray-600); }
-.blue { background: var(--info-50); color: var(--info-600); }
-.amber { background: var(--warning-50); color: var(--warning-600); }
-.green { background: var(--success-50); color: var(--success-600); }
-.orange { background: var(--orange-50); color: var(--orange-600); }
-.red { background: var(--danger-50); color: var(--danger-600); }
-.purple { background: #f1ecfd; color: #6a3fc8; }
+.grey { background: #f1e9dc; color: #6b5846; }
+.blue { background: #f8e6d1; color: #9a5a1e; }
+.amber { background: #fbefd3; color: #8a6412; }
+.green { background: #e6eedf; color: #46653a; }
+.orange { background: #f9e0cb; color: #a44f12; }
+.red { background: #f7ddd7; color: #9a3323; }
+.purple { background: var(--mocha); color: var(--champagne); }

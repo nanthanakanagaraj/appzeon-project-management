@@ -1,36 +1,46 @@
-/* ===== Design tokens ===== */
+/* ===== Fonts ===== */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap");
+
+/* ===== Design tokens: "Atelier" palette =====
+   Mocha Brown #5B4632 · Champagne Gold #F4D9A0 · Burnt Amber #C8792C · Espresso #1C1714 */
 :root {
-  /* Neutrals */
+  /* Brand */
+  --mocha: #5b4632;
+  --champagne: #f4d9a0;
+  --amber: #c8792c;
+  --espresso: #1c1714;
+
+  /* Warm neutrals */
   --gray-0: #ffffff;
-  --gray-50: #f7f8fa;
-  --gray-100: #eef0f4;
-  --gray-200: #e2e5eb;
-  --gray-300: #cdd2db;
-  --gray-400: #9aa2b1;
-  --gray-500: #6b7385;
-  --gray-600: #4b5263;
-  --gray-700: #343a48;
-  --gray-800: #222733;
-  --gray-900: #141821;
+  --gray-50: #f8f3ea;
+  --gray-100: #f1e9dc;
+  --gray-200: #e6dac7;
+  --gray-300: #d4c3aa;
+  --gray-400: #a8937b;
+  --gray-500: #7f6b57;
+  --gray-600: #5b4632;
+  --gray-700: #46362a;
+  --gray-800: #2e241c;
+  --gray-900: #1c1714;
 
-  /* Primary */
-  --primary-50: #eef3ff;
-  --primary-100: #dae5ff;
-  --primary-500: #3461e0;
-  --primary-600: #2a50c4;
-  --primary-700: #213f9c;
+  /* Primary = Burnt Amber */
+  --primary-50: #fcf4e9;
+  --primary-100: #f7e3c8;
+  --primary-500: #c8792c;
+  --primary-600: #a96221;
+  --primary-700: #7d4818;
 
-  /* Semantic */
-  --success-50: #e9f8ef;
-  --success-600: #1c8a4b;
-  --warning-50: #fff6e5;
-  --warning-600: #b26b00;
-  --danger-50: #fdecec;
-  --danger-600: #c93434;
-  --info-50: #e8f4fd;
-  --info-600: #1f6fb2;
-  --orange-50: #fff0e6;
-  --orange-600: #c45a12;
+  /* Semantic (warm-tuned) */
+  --success-50: #ebf1e4;
+  --success-600: #4f7040;
+  --warning-50: #fcf1d8;
+  --warning-600: #9a6b12;
+  --danger-50: #f8e1dc;
+  --danger-600: #a3392a;
+  --info-50: #f6e8d6;
+  --info-600: #9a5a1e;
+  --orange-50: #f9e2cd;
+  --orange-600: #b25a17;
 
   /* Spacing (8px scale) */
   --space-1: 4px;
@@ -43,27 +53,29 @@
   --space-8: 64px;
 
   /* Radius & shadow */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
   --radius-full: 999px;
-  --shadow-sm: 0 1px 2px rgba(20, 24, 33, 0.06);
-  --shadow-md: 0 4px 12px rgba(20, 24, 33, 0.08);
-  --shadow-lg: 0 16px 40px rgba(20, 24, 33, 0.18);
+  --shadow-sm: 0 1px 2px rgba(60, 40, 20, 0.06), 0 1px 1px rgba(60, 40, 20, 0.04);
+  --shadow-md: 0 8px 24px rgba(60, 40, 20, 0.10);
+  --shadow-lg: 0 24px 60px rgba(28, 23, 20, 0.28);
 
   /* Type */
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-brand: "Cinzel", Georgia, serif;
   --text-xs: 12px;
   --text-sm: 13px;
   --text-md: 14px;
   --text-lg: 16px;
   --text-xl: 20px;
-  --text-2xl: 26px;
+  --text-2xl: 30px;
 
   /* Layout */
-  --sidebar-width: 240px;
-  --topbar-height: 60px;
-  --focus-ring: 0 0 0 3px rgba(52, 97, 224, 0.25);
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+  --focus-ring: 0 0 0 3px rgba(200, 121, 44, 0.28);
 }
 
 /* ===== Base ===== */
@@ -82,16 +94,30 @@ body {
 body {
   font-family: var(--font-sans);
   font-size: var(--text-md);
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--gray-800);
-  background: var(--gray-50);
+  background:
+    radial-gradient(1200px 500px at 100% -10%, rgba(244, 217, 160, 0.35), transparent 60%),
+    var(--gray-50);
+  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4 {
   margin: 0;
   color: var(--gray-900);
-  line-height: 1.25;
+  line-height: 1.2;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+::selection {
+  background: var(--champagne);
+  color: var(--espresso);
 }
 
 p {
@@ -100,6 +126,7 @@ p {
 
 a {
   color: var(--primary-600);
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -129,8 +156,10 @@ textarea {
 }
 
 .card-title {
-  font-size: var(--text-lg);
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--mocha);
   margin-bottom: var(--space-4);
 }
 

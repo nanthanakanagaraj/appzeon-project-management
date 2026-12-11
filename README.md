@@ -336,13 +336,69 @@ The repository also includes `backend/smoke_test.sh`, which checks a running ser
 
 ## Screenshots
 
-| | |
-|---|---|
-| Login: ![Login](docs/screenshots/01-login.jpg) | Register: ![Register](docs/screenshots/02-register.jpg) |
+**Login**
 
-<!-- Add the remaining screenshots to docs/screenshots/ and reference them here:
-     03-admin-dashboard, 04-users, 05-projects, 06-project-detail, 07-tasks, 08-task-detail,
-     09-pm-dashboard, 10-dev-dashboard, 11-profile, 12-mobile-view -->
+![Login](docs/screenshots/01-login.jpg)
+
+**Register**
+
+![Register](docs/screenshots/02-register.jpg)
+
+**Admin dashboard**
+
+![Admin dashboard](docs/screenshots/03-admin-dashboard.jpg)
+
+**Admin dashboard: charts**
+
+![Admin dashboard: charts](docs/screenshots/04-admin-charts.jpg)
+
+**User management (admin)**
+
+![User management (admin)](docs/screenshots/05-users.jpg)
+
+**Projects**
+
+![Projects](docs/screenshots/06-projects.jpg)
+
+**Project detail: members & tasks**
+
+![Project detail: members & tasks](docs/screenshots/07-project-detail.jpg)
+
+**Tasks: search, filters, sort, pagination**
+
+![Tasks: search, filters, sort, pagination](docs/screenshots/08-tasks.jpg)
+
+**Task detail: comments & status actions**
+
+![Task detail: comments & status actions](docs/screenshots/09-task-detail.jpg)
+
+**Task detail: activity history**
+
+![Task detail: activity history](docs/screenshots/10-task-activity.jpg)
+
+**Profile**
+
+![Profile](docs/screenshots/11-profile.jpg)
+
+**Project manager dashboard**
+
+![Project manager dashboard](docs/screenshots/12-pm-dashboard.jpg)
+
+**Developer dashboard**
+
+![Developer dashboard](docs/screenshots/13-dev-dashboard.jpg)
+
+**Developer opening another developer's task → 404 "no access"**
+
+![Developer opening another developer's task → 404 "no access"](docs/screenshots/14-no-access.jpg)
+
+**Mobile: tasks (cards layout)**
+
+![Mobile: tasks (cards layout)](docs/screenshots/15-mobile-tasks.jpg)
+
+**Mobile: navigation drawer**
+
+![Mobile: navigation drawer](docs/screenshots/16-mobile-menu.jpg)
 
 ## Demo video
 

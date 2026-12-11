@@ -34,7 +34,7 @@
 }
 
 .status_changed .dot { background: var(--info-600); }
-.assigned .dot { background: #6a3fc8; }
+.assigned .dot { background: var(--mocha); }
 .created .dot { background: var(--success-600); }
 .commented .dot { background: var(--warning-600); }
 
