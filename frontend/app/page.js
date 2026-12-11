@@ -1,8 +1,17 @@
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { useAuth } from "@/context/AuthContext";
+import { FullPageSpinner } from "@/components/Spinner";
+
 export default function Home() {
-  return (
-    <main style={{ padding: "2rem" }}>
-      <h1>APPZEON PM</h1>
-      <p>Frontend scaffold is running.</p>
-    </main>
-  );
+  const { user, loading } = useAuth();
+  const router = useRouter();
+
+  useEffect(() => {
+    if (!loading) router.replace(user ? "/dashboard" : "/login");
+  }, [user, loading, router]);
+
+  return <FullPageSpinner />;
 }
