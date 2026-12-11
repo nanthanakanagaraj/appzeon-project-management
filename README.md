@@ -402,7 +402,7 @@ The repository also includes `backend/smoke_test.sh`, which checks a running ser
 
 ## Demo video
 
-Video: <link>
+Video: https://drive.google.com/file/d/1bfQOOhAiTQRC6B2UDz0Dd0gkLcgiZF7z/view?usp=sharing
 
 ## Project structure
 
